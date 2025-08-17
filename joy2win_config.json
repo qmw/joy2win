@@ -1,0 +1,20 @@
+{
+    "mouse_sensitivity": 10.0,
+    "deadzone": 0.1,
+    "button_mappings": {
+        "a": "left_click",
+        "b": "right_click",
+        "x": "t",
+        "y": "h",
+        "left_bumper": "esc",
+        "right_bumper": "enter",
+        "left_trigger": "c",
+        "right_trigger": "e"
+    },
+    "dpad_mappings": {
+        "up": "up_arrow",
+        "down": "down_arrow",
+        "left": "left_arrow",
+        "right": "right_arrow"
+    }
+}
